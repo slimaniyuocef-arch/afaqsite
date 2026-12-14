@@ -1,0 +1,8 @@
+[
+  { "src": "assets/images/team.jpg", "ar": "فريقنا في العمل", "en": "Our team at work" },
+  { "src": "assets/images/meeting.jpg", "ar": "جلسة استشارية", "en": "A consulting session" },
+  { "src": "assets/images/development.jpg", "ar": "بناء منتج رقمي", "en": "Building a digital product" },
+  { "src": "assets/images/workshop.jpg", "ar": "ورشة تخطيط", "en": "A planning workshop" },
+  { "src": "assets/images/partners.jpg", "ar": "شراكة تبدأ بثقة", "en": "Partnership starts with trust" },
+  { "src": "assets/images/office.jpg", "ar": "مكتبنا في الرياض", "en": "Our office in Riyadh" }
+]

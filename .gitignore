@@ -1,0 +1,9 @@
+node_modules/
+public/
+dist/
+shots/
+
+# Local secrets never go to GitHub.
+.env
+.env.*
+!.env.example

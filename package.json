@@ -1,0 +1,14 @@
+{
+  "name": "afaq-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild worker.js --bundle --format=esm --platform=browser --target=es2022 --outfile=dist/worker.js",
+    "netlify:build": "node build-netlify.mjs"
+  },
+  "dependencies": {
+    "@freebuff/auth": "^0.1.0",
+    "@netlify/blobs": "^11.1.13",
+    "esbuild": "^0.28.2"
+  }
+}

@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>أُفُق | Afaq</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" data-i18n="brandMark">أ</span>
+        <span class="brand-name" data-i18n="brand">أُفُق</span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#services" data-i18n="nav.services">الخدمات</a>
+        <a href="#gallery" data-i18n="nav.gallery">الصور</a>
+        <a href="#about" data-i18n="nav.about">من نحن</a>
+        <a href="#contact" data-i18n="nav.contact">تواصل معنا</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="lang-switch" id="langSwitch" type="button" aria-label="Change language">
+          <span id="langLabel">EN</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-inner">
+        <p class="eyebrow" data-i18n="hero.eyebrow">حلول أعمال بمعايير عالمية</p>
+        <h1 data-i18n="hero.title">نبني حلولاً تساعد شركتك على النمو</h1>
+        <p class="lead" data-i18n="hero.text">
+          نص مؤقت: نعمل مع الفرق الطموحة لتحويل الأفكار إلى نتائج واضحة وسريعة.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact" data-i18n="hero.cta">ابدأ الآن</a>
+          <a class="btn btn-ghost" href="#services" data-i18n="hero.cta2">تعرّف على خدماتنا</a>
+        </div>
+        </div>
+        <div class="hero-card">
+          <img src="assets/images/team.jpg" alt="فريق أُفُق في العمل" />
+        </div>
+      </div>
+      <div class="hero-glow" aria-hidden="true"></div>
+    </section>
+
+    <section class="stats">
+      <div class="container stats-grid">
+        <div class="stat">
+          <strong>120+</strong>
+          <span data-i18n="stats.clients">عميل</span>
+        </div>
+        <div class="stat">
+          <strong>15</strong>
+          <span data-i18n="stats.years">سنة خبرة</span>
+        </div>
+        <div class="stat">
+          <strong>98%</strong>
+          <span data-i18n="stats.satisfaction">رضا العملاء</span>
+        </div>
+        <div class="stat">
+          <strong>24/7</strong>
+          <span data-i18n="stats.support">دعم</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow" data-i18n="services.eyebrow">خدماتنا</p>
+          <h2 data-i18n="services.title">ما نقوم به</h2>
+          <p class="section-text" data-i18n="services.text">
+            نص مؤقت: أربعة مجالات رئيسية نقدّم فيها قيمة واضحة لعملائنا.
+          </p>
+        </div>
+
+        <div class="cards">
+          <article class="card" data-service="one" tabindex="0">
+            <div class="card-icon" aria-hidden="true">◆</div>
+            <h3 data-i18n="services.one.title">الاستشارات</h3>
+            <p data-i18n="services.one.text">نص مؤقت: نساعدك على وضع خطة واضحة قبل أن تبدأ التنفيذ.</p>
+            <p class="card-price" data-price="one" data-i18n="services.one.price">من 120,000 دج</p>
+            <button class="card-more" type="button" data-i18n="services.more">اعرف المزيد</button>
+          </article>
+          <article class="card" data-service="two" tabindex="0">
+            <div class="card-icon" aria-hidden="true">▲</div>
+            <h3 data-i18n="services.two.title">التطوير</h3>
+            <p data-i18n="services.two.text">نص مؤقت: نبني منتجات وخدمات رقمية سريعة وسهلة الاستخدام.</p>
+            <p class="card-price" data-price="two" data-i18n="services.two.price">من 420,000 دج</p>
+            <button class="card-more" type="button" data-i18n="services.more">اعرف المزيد</button>
+          </article>
+          <article class="card" data-service="three" tabindex="0">
+            <div class="card-icon" aria-hidden="true">●</div>
+            <h3 data-i18n="services.three.title">الدعم والتشغيل</h3>
+            <p data-i18n="services.three.text">نص مؤقت: نبقى معك بعد الإطلاق لضمان استقرار العمل.</p>
+            <p class="card-price" data-price="three" data-i18n="services.three.price">من 70,000 دج شهرياً</p>
+            <button class="card-more" type="button" data-i18n="services.more">اعرف المزيد</button>
+          </article>
+          <article class="card" data-service="four" tabindex="0">
+            <div class="card-icon" aria-hidden="true">✦</div>
+            <h3 data-i18n="services.four.title">الاستثمارات</h3>
+            <p data-i18n="services.four.text">نص مؤقت: ندرس الفرصة والمخاطر قبل أن تضع رأس مالك.</p>
+            <p class="card-price" data-price="four" data-i18n="services.four.price">عرض سعر خاص</p>
+            <button class="card-more" type="button" data-i18n="services.more">اعرف المزيد</button>
+          </article>
+        </div>
+
+        <p class="price-note" data-i18n="services.priceNote">
+          الأسعار تقديرية وقد تختلف حسب حجم العمل. اطلب عرض سعر دقيقاً من قسم التواصل.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="steps">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow" data-i18n="steps.eyebrow">كيف نعمل</p>
+          <h2 data-i18n="steps.title">ثلاث خطوات بسيطة للبدء</h2>
+          <p class="section-text" data-i18n="steps.text">
+            نص مؤقت: نعمل بخطوات واضحة حتى تعرف ما يحدث في كل مرحلة.
+          </p>
+        </div>
+
+        <div class="steps">
+          <article class="step">
+            <span class="step-num" aria-hidden="true">1</span>
+            <h3 data-i18n="steps.one.title">تواصل معنا</h3>
+            <p data-i18n="steps.one.text">نص مؤقت: أخبرنا بمشروعك وميزانيتك في رسالة قصيرة.</p>
+          </article>
+          <article class="step">
+            <span class="step-num" aria-hidden="true">2</span>
+            <h3 data-i18n="steps.two.title">نرسل خطة وعرض سعر</h3>
+            <p data-i18n="steps.two.text">نص مؤقت: نرد خلال يوم عمل بعرض واضح: الخطوات والوقت والسعر.</p>
+          </article>
+          <article class="step">
+            <span class="step-num" aria-hidden="true">3</span>
+            <h3 data-i18n="steps.three.title">نبدأ التنفيذ</h3>
+            <p data-i18n="steps.three.text">نص مؤقت: نعمل معك ونحدّثك في كل مرحلة حتى التسليم.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="about">
+      <div class="container about-inner">
+        <div class="about-text">
+          <p class="eyebrow" data-i18n="about.eyebrow">من نحن</p>
+          <h2 data-i18n="about.title">فريق صغير، نتائج كبيرة</h2>
+          <p data-i18n="about.text">
+            نص مؤقت: نحن فريق من المختصين نعمل عن قرب مع كل عميل. نؤمن أن العمل الجيد يبدأ بفهم واضح للمشكلة.
+          </p>
+          <ul class="list">
+            <li data-i18n="about.point1">تواصل مباشر بدون وسطاء</li>
+            <li data-i18n="about.point2">مواعيد تسليم واضحة</li>
+            <li data-i18n="about.point3">جودة قابلة للقياس</li>
+          </ul>
+        </div>
+        <div class="about-visual" aria-hidden="true">
+          <div class="visual-box"></div>
+          <div class="visual-box small"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow" data-i18n="gallery.eyebrow">معرض الصور</p>
+          <h2 data-i18n="gallery.title">لحظات من عملنا</h2>
+          <p class="section-text" data-i18n="gallery.text">
+            نص مؤقت: صور من فريقنا ومشاريعنا. اضغط على أي صورة لتكبيرها.
+          </p>
+        </div>
+
+        <div class="gallery-tools">
+          <input class="gallery-caption" id="photoCaption" type="text" maxlength="80" placeholder="اكتب تعليقاً على الصورة (اختياري)" data-i18n-placeholder="gallery.captionPh" />
+          <button class="btn btn-ghost btn-small" id="addPhoto" type="button" data-i18n="gallery.add">إضافة صورة</button>
+          <button class="btn btn-ghost btn-small btn-tiny" id="restorePhotos" type="button" data-i18n="gallery.restore" hidden>استعادة الصور الأصلية</button>
+          <input id="photoInput" type="file" accept="image/*" multiple hidden />
+          <button class="btn btn-ghost btn-small btn-tiny" id="importLocal" type="button" data-i18n="edit.import" hidden>رفع تعديلاتي المحفوظة</button>
+          <button class="btn btn-ghost btn-tiny owner-out" id="ownerOut" type="button" data-i18n="edit.signOut" hidden>خروج</button>
+          <span class="gallery-note owner-state" id="ownerState" data-i18n="edit.ownerNote" hidden>وضع التعديل مفعّل — تعديلاتك تظهر لكل الزوار.</span>
+          <span class="gallery-note" data-i18n="gallery.note">التعديلات تُحفظ على الموقع وتظهر لكل الزوار.</span>
+        </div>
+        <p class="gallery-msg" id="galleryMsg" role="status" aria-live="polite" hidden></p>
+
+
+        <div class="gallery" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container cta-inner">
+        <div>
+          <h2 data-i18n="cta.title">لديك مشروع في بالك؟</h2>
+          <p data-i18n="cta.text">نص مؤقت: أرسل لنا فكرة قصيرة، ونرد خلال يوم عمل بعرض واضح.</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="#contact" data-i18n="cta.ask">اطلب عرض سعر</a>
+          <a class="btn btn-ghost" href="https://wa.me/213553755887" target="_blank" rel="noopener" data-i18n="cta.whatsapp">تحدث على واتساب</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container contact-inner">
+        <div class="section-head">
+          <p class="eyebrow" data-i18n="contact.eyebrow">تواصل معنا</p>
+          <h2 data-i18n="contact.title">لنتحدث عن مشروعك</h2>
+          <p class="section-text" data-i18n="contact.text">
+            أرسل لنا رسالة أو اتصل بنا مباشرة، ونرد عليك في أسرع وقت.
+          </p>
+        </div>
+
+        <div class="contact-layout">
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="field">
+              <label for="name" data-i18n="form.name">الاسم</label>
+              <input id="name" name="name" type="text" autocomplete="name" required placeholder="اسمك" data-i18n-placeholder="form.namePh" />
+            </div>
+            <div class="field">
+              <label for="email" data-i18n="form.email">البريد الإلكتروني</label>
+              <input id="email" name="email" type="email" autocomplete="email" dir="ltr" required placeholder="name@example.com" />
+            </div>
+            <div class="field">
+              <label for="message" data-i18n="form.message">الرسالة</label>
+              <textarea id="message" name="message" rows="5" required placeholder="اكتب رسالتك هنا" data-i18n-placeholder="form.messagePh"></textarea>
+            </div>
+            <button class="btn btn-primary" type="submit" data-i18n="form.send">إرسال الرسالة</button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+
+          <div class="contact-info">
+            <a class="contact-item" href="mailto:slimaniyuocef@gmail.com">
+              <span class="contact-label" data-i18n="contact.email">البريد الإلكتروني</span>
+              <span class="contact-value">slimaniyuocef@gmail.com</span>
+            </a>
+            <a class="contact-item" href="tel:+213553755887">
+              <span class="contact-label" data-i18n="contact.phone">الهاتف</span>
+              <span class="contact-value" dir="ltr">+213 553 75 58 87</span>
+            </a>
+            <a class="contact-item" href="https://wa.me/213553755887" target="_blank" rel="noopener">
+              <span class="contact-label" data-i18n="contact.whatsapp">واتساب</span>
+              <span class="contact-value" data-i18n="contact.whatsappValue">تحدث معنا مباشرة</span>
+            </a>
+            <div class="contact-item">
+              <span class="contact-label" data-i18n="contact.address">العنوان</span>
+              <span class="contact-value" data-i18n="contact.addressValue">الجزائر</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p data-i18n="footer.rights">© 2026 أُفُق. جميع الحقوق محفوظة.</p>
+      <a href="#top" data-i18n="footer.top">العودة للأعلى</a>
+    </div>
+  </footer>
+
+  <div class="service-modal" id="serviceModal" role="dialog" aria-modal="true" aria-labelledby="serviceTitle" hidden>
+    <div class="service-panel">
+      <button class="service-close" id="serviceClose" type="button" aria-label="إغلاق">×</button>
+      <span class="service-label" data-i18n="services.details" id="serviceLabel">تفاصيل الخدمة</span>
+      <div class="card-icon" id="serviceIcon" aria-hidden="true">◆</div>
+      <h3 id="serviceTitle"></h3>
+      <p class="service-detail" id="serviceDetail"></p>
+      <ul class="service-points" id="servicePoints"></ul>
+      <p class="service-price" id="servicePrice"></p>
+      <div class="service-actions">
+        <button class="btn btn-primary" id="serviceQuote" type="button"></button>
+        <button class="btn btn-ghost" id="serviceBack" type="button"></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image" hidden>
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close">×</button>
+    <figure class="lightbox-figure">
+      <img id="lightboxImg" src="" alt="" />
+      <figcaption id="lightboxCap"></figcaption>
+    </figure>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
