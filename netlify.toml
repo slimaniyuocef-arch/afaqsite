@@ -1,3 +1,15 @@
+# Owner link: the site opens in edit mode at /owner. Visitors use /.
+[[redirects]]
+  from = "/owner"
+  to = "/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/owner/"
+  to = "/owner"
+  status = 301
+  force = true
+
 [build]
   command = "npm run netlify:build"
   publish = "public"

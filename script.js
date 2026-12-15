@@ -572,6 +572,11 @@ try {
 
 applyLanguage(currentLang);
 
+// The owner link (/owner) asks for the password and turns on edit mode.
+if (/^\/owner\/?$/i.test(window.location.pathname)) {
+  unlockEdit();
+}
+
 langSwitch.addEventListener("click", () => {
   currentLang = currentLang === "ar" ? "en" : "ar";
   applyLanguage(currentLang);
