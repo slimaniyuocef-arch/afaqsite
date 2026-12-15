@@ -710,7 +710,7 @@ function renderGallery() {
     else button.dataset.src = item.src;
 
     const img = document.createElement("img");
-    img.src = item.src;
+    img.src = new URL(item.src, "/").href;
     img.alt = text || translations[currentLang]["gallery.photoAlt"];
     img.loading = "lazy";
     button.append(img);
@@ -764,7 +764,7 @@ async function loadSavedPhotos() {
   renderGallery();
 }
 
-fetch("gallery.json", { cache: "no-store" })
+fetch("/gallery.json", { cache: "no-store" })
   .then((res) => res.json())
   .then((items) => {
     defaultPhotos = Array.isArray(items) ? items : [];

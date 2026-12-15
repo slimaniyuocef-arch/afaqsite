@@ -545,7 +545,7 @@ export default async function handler(request, context = {}) {
     }
   } catch (e) {
     console.error("afaq api error", e);
-    return json({ error: "server" }, 500);
+    return json({ error: "server", debug: String((e && e.stack) || e) }, 500);
   }
 
   return json({ error: "notFound" }, 404);
