@@ -414,6 +414,9 @@ function postJson(path, data) {
   });
 }
 
+// Edit mode opens only at the owner link, even if the owner is signed in here.
+const isOwnerPage = /^\/owner\/?$/i.test(window.location.pathname);
+
 // The owner makes a password once, then signs in with it.
 async function unlockEdit() {
   const dict = translations[currentLang];
@@ -465,6 +468,7 @@ if (ownerOutBtn) {
 let markClicks = 0;
 let markTimer = null;
 document.querySelector(".brand-mark").addEventListener("click", () => {
+  if (!isOwnerPage) return;
   markClicks++;
   clearTimeout(markTimer);
   markTimer = setTimeout(() => {
@@ -518,7 +522,7 @@ async function loadServerContent() {
   remoteHidden = new Set(Array.isArray(data.hidden) ? data.hidden : []);
   hiddenSrcs = remoteHidden;
   applyPrices();
-  setEditMode(Boolean(data.isOwner));
+  setEditMode(Boolean(data.isOwner) && isOwnerPage);
   updateRestoreBtn();
   renderGallery();
 }
@@ -573,7 +577,7 @@ try {
 applyLanguage(currentLang);
 
 // The owner link (/owner) asks for the password and turns on edit mode.
-if (/^\/owner\/?$/i.test(window.location.pathname)) {
+if (isOwnerPage) {
   unlockEdit();
 }
 
