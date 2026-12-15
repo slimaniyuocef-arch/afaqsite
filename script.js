@@ -710,7 +710,7 @@ function renderGallery() {
     else button.dataset.src = item.src;
 
     const img = document.createElement("img");
-    img.src = new URL(item.src, "/").href;
+    img.src = new URL(item.src, window.location.origin + "/").href;
     img.alt = text || translations[currentLang]["gallery.photoAlt"];
     img.loading = "lazy";
     button.append(img);
