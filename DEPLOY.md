@@ -1,52 +1,40 @@
-# نشر الموقع على Netlify من GitHub
+# نشر موقع أُفُق
 
-الموقع يحتاج Netlify Functions و Netlify Blobs. لا تنشر بالسحب (drag and drop) لأن الدوال لا تعمل.
+الموقع يعمل الآن على Freebuff Sites (Cloudflare Workers + D1 + R2).
 
-## 1. اربط المشروع بـ GitHub
+## الروابط
 
-في Freebuff: النقاط الثلاث ⋮ في سطر المشروع ← **Connect to GitHub…** ← وافق.
-تأكد أن المستودع يحتوي هذه الملفات:
+- رابط الزوار: `https://afaq-4vs5lx.freebuff.site/`
+- رابط المالك: `https://afaq-4vs5lx.freebuff.site/owner` — يطلب كلمة السر ويفتح التعديل.
+- رابط المعاينة: `https://afaq-4vs5lx-preview.freebuff.site/`
 
-- `index.html`, `styles.css`, `script.js`, `gallery.json`
-- `assets/images/`
-- `netlify.toml`
-- `build-netlify.mjs`
-- `package.json`, `package-lock.json`
-- `netlify/functions/api.mjs`
+رابط الزوار للقراءة فقط. أدوات التعديل تظهر في `/owner` فقط، حتى لو فتح المالك الرابط العام.
 
-مجلدا `public/` و`node_modules/` غير مرفوعين، وهذا صحيح: Netlify يبنيهما.
+## كلمة سر المالك
 
-## 2. استورد المستودع في Netlify
+كلمة السر تأتي من سرّ الموقع `AFAQ_OWNER_PASSWORD` (8 أحرف أو أكثر):
 
-1. افتح `https://app.netlify.com/start`.
-2. اختر **Import from GitHub**.
-3. اختر المستودع.
-4. اترك الإعدادات كما هي. `netlify.toml` يضبط:
-   - أمر البناء: `npm run netlify:build`
-   - مجلد النشر: `public`
-   - مجلد الدوال: `netlify/functions`
-5. اضغط **Deploy**.
+1. افتح لوحة Freebuff ← مشروع **Afaq** ← **Sites** ← **production** ← **Secrets**.
+2. أضف سراً باسم `AFAQ_OWNER_PASSWORD` وقيمته كلمة السر التي تريدها.
+3. افتح `/owner` وأدخل كلمة السر.
 
-## 3. أضف كلمة سر المالك
+بدون هذا السر الموقع يبقى للقراءة فقط ولا يمكن التعديل.
+لتغيير كلمة السر لاحقاً: غيّر السر، ثم احذف مفتاح `owner` من جدول `kv` في قاعدة البيانات (أو اتصل بي).
 
-1. في Netlify: **Site configuration** ← **Environment variables**.
-2. اضغط **Add a variable**.
-3. الاسم: `AFAQ_OWNER_PASSWORD`
-4. القيمة: كلمة سر قوية، 8 أحرف أو أكثر.
-5. احفظ، ثم **Deploys** ← **Trigger deploy** ← **Deploy site**.
-6. اختياري: لتشغيل مساعد الكتابة بالذكاء الاصطناعي أضف متغيراً اسمه `ROUTERPLUS_API_KEY` بقيمة المفتاح من `https://app.routerplus.com/console/keys`. أضف رصيداً 25 دولاراً على الأقل من `https://app.routerplus.com/console/billing` قبل أول استخدام. المفتاح يبقى في Netlify فقط، ولا يوضع في المستودع.
+## أين تُحفظ البيانات
 
-بدون هذا المتغير الموقع يُقرأ فقط، ولا يمكن التعديل.
+- الأسعار والعنوان والصورة المخفية: جدول `kv` في قاعدة D1 (الربط `DB`).
+- الصور المرفوعة: مساحة R2 (الربط `FILES`).
+- كلاهما يُقرأ من السيرفر ويراه كل الزوار.
 
-## 4. بعد النشر
+## التعديل والنشر
 
-1. رابط الزوار: `https://afaq-dz.netlify.app/`
-2. رابط المالك: `https://afaq-dz.netlify.app/owner` — يطلب كلمة السر ويفتح التعديل.
-3. أدخل `AFAQ_OWNER_PASSWORD`.
-4. عدّل الأسعار وارفع الصور. يحفظها Netlify Blobs، ويراها كل زائر.
+- ملفات الموقع: `index.html`, `styles.css`, `script.js`, `gallery.json`, `assets/images/`.
+- السيرفر: `worker.js`.
+- بناء ملفات النشر: `npm run netlify:build` ← ينسخ الملفات الثابتة إلى `public/`.
+- بعدها يُنشر عبر Sites بملف `sites.preview.json`.
+- للتجربة المحلية: `npx wrangler dev --port 3003 --ip 0.0.0.0` (الإعدادات في `wrangler.toml` والأسرار المحلية في `.dev.vars`).
 
-## ملاحظات
+## أسرار اختيارية
 
-- الأسعار والصور تُحفظ في Netlify Blobs، لا في المتصفح.
-- لتغيير كلمة السر: غيّر قيمة `AFAQ_OWNER_PASSWORD` في Netlify ثم أعد النشر.
-- لا تضع أي مفتاح في المستودع. الأسرار في Netlify فقط.
+- `ROUTERPLUS_API_KEY`: لمساعد الكتابة بالذكاء الاصطناعي (أضف نفس السر في Sites ← Secrets). بدونه زر الذكاء الاصطناعي يعطي رسالة أن المفتاح غير موجود.

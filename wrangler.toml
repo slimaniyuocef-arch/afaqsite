@@ -1,0 +1,19 @@
+# Local test configuration. Freebuff Sites deploys with sites.preview.json.
+# Local secrets live in .dev.vars (not committed).
+name = "afaq"
+main = "worker.js"
+compatibility_date = "2026-12-15"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+run_worker_first = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "afaq-local"
+database_id = "00000000-0000-0000-0000-000000000000"
+
+[[r2_buckets]]
+binding = "FILES"
+bucket_name = "afaq-local"

@@ -26,7 +26,7 @@ const MAX_FAILS = 5;
 const LOCK_MS = 15 * 60 * 1000;
 const IMAGE_TYPES = new Set(["image/jpeg", "image/png", "image/webp", "image/gif"]);
 const MEDIA_KEY = /^photos\/[A-Za-z0-9-]+\.(jpg|png|webp|gif)$/;
-const HIDDEN_SRC = /^assets\/[A-Za-z0-9._-]+$/;
+const HIDDEN_SRC = /^assets\/[A-Za-z0-9._/-]+$/;
 const COOKIE = "afaq_owner";
 const SESSION_SECONDS = 30 * 24 * 60 * 60;
 

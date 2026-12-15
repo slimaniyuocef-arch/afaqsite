@@ -7,3 +7,7 @@ shots/
 .env
 .env.*
 !.env.example
+
+# Local wrangler state
+.wrangler/
+.dev.vars
